@@ -1,0 +1,266 @@
+2026-06-03 10:27:36,031 | WARNING | file soldiers.json is empty or missing
+2026-06-03 10:27:36,031 | INFO | Validating data
+2026-06-03 10:27:36,031 | INFO | Data was validated correctly
+2026-06-03 10:27:36,031 | INFO | Solider 1 was created
+2026-06-03 10:27:36,031 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:36,258 | INFO | file was copied
+2026-06-03 10:27:36,258 | INFO | Validating data
+2026-06-03 10:27:36,258 | INFO | Data was validated correctly
+2026-06-03 10:27:36,258 | INFO | Solider 2 was created
+2026-06-03 10:27:36,258 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:36,456 | INFO | file was copied
+2026-06-03 10:27:36,456 | INFO | Validating data
+2026-06-03 10:27:36,456 | INFO | Data was validated correctly
+2026-06-03 10:27:36,456 | INFO | Solider 3 was created
+2026-06-03 10:27:36,456 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:36,661 | INFO | file was copied
+2026-06-03 10:27:36,661 | INFO | Validating data
+2026-06-03 10:27:36,661 | INFO | Data was validated correctly
+2026-06-03 10:27:36,661 | INFO | Solider 4 was created
+2026-06-03 10:27:36,662 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:36,886 | INFO | file was copied
+2026-06-03 10:27:36,886 | INFO | Validating data
+2026-06-03 10:27:36,886 | INFO | Data was validated correctly
+2026-06-03 10:27:36,886 | INFO | Solider 5 was created
+2026-06-03 10:27:36,887 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:37,103 | INFO | file was copied
+2026-06-03 10:27:37,103 | INFO | Validating data
+2026-06-03 10:27:37,103 | INFO | Data was validated correctly
+2026-06-03 10:27:37,103 | INFO | Solider 6 was created
+2026-06-03 10:27:37,103 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:37,305 | INFO | file was copied
+2026-06-03 10:27:37,306 | INFO | Validating data
+2026-06-03 10:27:37,306 | INFO | Data was validated correctly
+2026-06-03 10:27:37,306 | INFO | Solider 7 was created
+2026-06-03 10:27:37,306 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:37,568 | INFO | file was copied
+2026-06-03 10:27:37,568 | INFO | Validating data
+2026-06-03 10:27:37,568 | INFO | Data was validated correctly
+2026-06-03 10:27:37,568 | INFO | Solider 8 was created
+2026-06-03 10:27:37,569 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:37,815 | INFO | file was copied
+2026-06-03 10:27:37,815 | INFO | Validating data
+2026-06-03 10:27:37,815 | INFO | Data was validated correctly
+2026-06-03 10:27:37,815 | INFO | Solider 9 was created
+2026-06-03 10:27:37,816 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:38,033 | INFO | file was copied
+2026-06-03 10:27:38,033 | INFO | Validating data
+2026-06-03 10:27:38,033 | INFO | Data was validated correctly
+2026-06-03 10:27:38,033 | INFO | Solider 10 was created
+2026-06-03 10:27:38,033 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:38,286 | INFO | file was copied
+2026-06-03 10:27:38,286 | INFO | Validating data
+2026-06-03 10:27:38,286 | INFO | Data was validated correctly
+2026-06-03 10:27:38,286 | INFO | Solider 11 was created
+2026-06-03 10:27:38,287 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:38,489 | INFO | file was copied
+2026-06-03 10:27:38,489 | INFO | Validating data
+2026-06-03 10:27:38,489 | INFO | Data was validated correctly
+2026-06-03 10:27:38,489 | INFO | Solider 12 was created
+2026-06-03 10:27:38,490 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:38,737 | INFO | file was copied
+2026-06-03 10:27:38,737 | INFO | Validating data
+2026-06-03 10:27:38,737 | INFO | Data was validated correctly
+2026-06-03 10:27:38,737 | INFO | Solider 13 was created
+2026-06-03 10:27:38,737 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:38,940 | INFO | file was copied
+2026-06-03 10:27:38,940 | INFO | Validating data
+2026-06-03 10:27:38,941 | INFO | Data was validated correctly
+2026-06-03 10:27:38,941 | INFO | Solider 14 was created
+2026-06-03 10:27:38,941 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:39,167 | INFO | file was copied
+2026-06-03 10:27:39,167 | INFO | Validating data
+2026-06-03 10:27:39,167 | INFO | Data was validated correctly
+2026-06-03 10:27:39,167 | INFO | Solider 15 was created
+2026-06-03 10:27:39,168 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:39,380 | INFO | file was copied
+2026-06-03 10:27:39,380 | INFO | Validating data
+2026-06-03 10:27:39,380 | INFO | Data was validated correctly
+2026-06-03 10:27:39,380 | INFO | Solider 16 was created
+2026-06-03 10:27:39,381 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:39,610 | INFO | file was copied
+2026-06-03 10:27:39,611 | INFO | Validating data
+2026-06-03 10:27:39,611 | INFO | Data was validated correctly
+2026-06-03 10:27:39,611 | INFO | Solider 17 was created
+2026-06-03 10:27:39,611 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:39,825 | INFO | file was copied
+2026-06-03 10:27:39,825 | INFO | Validating data
+2026-06-03 10:27:39,825 | INFO | Data was validated correctly
+2026-06-03 10:27:39,825 | INFO | Solider 18 was created
+2026-06-03 10:27:39,826 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:40,068 | INFO | file was copied
+2026-06-03 10:27:40,069 | INFO | Validating data
+2026-06-03 10:27:40,069 | INFO | Data was validated correctly
+2026-06-03 10:27:40,069 | INFO | Solider 19 was created
+2026-06-03 10:27:40,069 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:40,479 | INFO | file was copied
+2026-06-03 10:27:40,479 | INFO | Validating data
+2026-06-03 10:27:40,479 | INFO | Data was validated correctly
+2026-06-03 10:27:40,479 | INFO | Solider 20 was created
+2026-06-03 10:27:40,480 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:40,986 | INFO | file was copied
+2026-06-03 10:27:40,986 | INFO | Validating data
+2026-06-03 10:27:40,986 | INFO | Data was validated correctly
+2026-06-03 10:27:40,986 | INFO | Solider 21 was created
+2026-06-03 10:27:40,987 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:41,253 | INFO | file was copied
+2026-06-03 10:27:41,253 | INFO | Validating data
+2026-06-03 10:27:41,253 | INFO | Data was validated correctly
+2026-06-03 10:27:41,253 | INFO | Solider 22 was created
+2026-06-03 10:27:41,255 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:41,719 | INFO | file was copied
+2026-06-03 10:27:41,719 | INFO | Validating data
+2026-06-03 10:27:41,719 | INFO | Data was validated correctly
+2026-06-03 10:27:41,719 | INFO | Solider 23 was created
+2026-06-03 10:27:41,720 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:42,001 | INFO | file was copied
+2026-06-03 10:27:42,001 | INFO | Validating data
+2026-06-03 10:27:42,001 | INFO | Data was validated correctly
+2026-06-03 10:27:42,001 | INFO | Solider 24 was created
+2026-06-03 10:27:42,002 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:27:42,240 | INFO | file was copied
+2026-06-03 10:27:42,241 | INFO | Validating data
+2026-06-03 10:27:42,241 | INFO | Data was validated correctly
+2026-06-03 10:27:42,241 | INFO | Solider 25 was created
+2026-06-03 10:27:42,241 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:27,444 | WARNING | file soldiers.json is empty or missing
+2026-06-03 10:28:27,444 | INFO | Validating data
+2026-06-03 10:28:27,444 | INFO | Data was validated correctly
+2026-06-03 10:28:27,444 | INFO | Solider 1 was created
+2026-06-03 10:28:27,444 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:27,686 | INFO | file was copied
+2026-06-03 10:28:27,686 | INFO | Validating data
+2026-06-03 10:28:27,686 | INFO | Data was validated correctly
+2026-06-03 10:28:27,686 | INFO | Solider 2 was created
+2026-06-03 10:28:27,687 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:27,897 | INFO | file was copied
+2026-06-03 10:28:27,897 | INFO | Validating data
+2026-06-03 10:28:27,897 | INFO | Data was validated correctly
+2026-06-03 10:28:27,898 | INFO | Solider 3 was created
+2026-06-03 10:28:27,898 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:28,111 | INFO | file was copied
+2026-06-03 10:28:28,111 | INFO | Validating data
+2026-06-03 10:28:28,112 | INFO | Data was validated correctly
+2026-06-03 10:28:28,112 | INFO | Solider 4 was created
+2026-06-03 10:28:28,112 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:28,345 | INFO | file was copied
+2026-06-03 10:28:28,345 | INFO | Validating data
+2026-06-03 10:28:28,346 | INFO | Data was validated correctly
+2026-06-03 10:28:28,346 | INFO | Solider 5 was created
+2026-06-03 10:28:28,347 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:28,572 | INFO | file was copied
+2026-06-03 10:28:28,572 | INFO | Validating data
+2026-06-03 10:28:28,572 | INFO | Data was validated correctly
+2026-06-03 10:28:28,572 | INFO | Solider 6 was created
+2026-06-03 10:28:28,572 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:28,809 | INFO | file was copied
+2026-06-03 10:28:28,809 | INFO | Validating data
+2026-06-03 10:28:28,809 | INFO | Data was validated correctly
+2026-06-03 10:28:28,809 | INFO | Solider 7 was created
+2026-06-03 10:28:28,810 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:29,052 | INFO | file was copied
+2026-06-03 10:28:29,052 | INFO | Validating data
+2026-06-03 10:28:29,052 | INFO | Data was validated correctly
+2026-06-03 10:28:29,053 | INFO | Solider 8 was created
+2026-06-03 10:28:29,053 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:29,273 | INFO | file was copied
+2026-06-03 10:28:29,273 | INFO | Validating data
+2026-06-03 10:28:29,274 | INFO | Data was validated correctly
+2026-06-03 10:28:29,274 | INFO | Solider 9 was created
+2026-06-03 10:28:29,274 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:29,518 | INFO | file was copied
+2026-06-03 10:28:29,519 | INFO | Validating data
+2026-06-03 10:28:29,519 | INFO | Data was validated correctly
+2026-06-03 10:28:29,519 | INFO | Solider 10 was created
+2026-06-03 10:28:29,519 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:29,749 | INFO | file was copied
+2026-06-03 10:28:29,750 | INFO | Validating data
+2026-06-03 10:28:29,750 | INFO | Data was validated correctly
+2026-06-03 10:28:29,750 | INFO | Solider 11 was created
+2026-06-03 10:28:29,750 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:29,985 | INFO | file was copied
+2026-06-03 10:28:29,985 | INFO | Validating data
+2026-06-03 10:28:29,985 | INFO | Data was validated correctly
+2026-06-03 10:28:29,985 | INFO | Solider 12 was created
+2026-06-03 10:28:29,985 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:30,204 | INFO | file was copied
+2026-06-03 10:28:30,204 | INFO | Validating data
+2026-06-03 10:28:30,204 | INFO | Data was validated correctly
+2026-06-03 10:28:30,204 | INFO | Solider 13 was created
+2026-06-03 10:28:30,204 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:30,431 | INFO | file was copied
+2026-06-03 10:28:30,431 | INFO | Validating data
+2026-06-03 10:28:30,431 | INFO | Data was validated correctly
+2026-06-03 10:28:30,431 | INFO | Solider 14 was created
+2026-06-03 10:28:30,432 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:30,648 | INFO | file was copied
+2026-06-03 10:28:30,648 | INFO | Validating data
+2026-06-03 10:28:30,648 | INFO | Data was validated correctly
+2026-06-03 10:28:30,648 | INFO | Solider 15 was created
+2026-06-03 10:28:30,649 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:30,901 | INFO | file was copied
+2026-06-03 10:28:30,901 | INFO | Validating data
+2026-06-03 10:28:30,901 | INFO | Data was validated correctly
+2026-06-03 10:28:30,901 | INFO | Solider 16 was created
+2026-06-03 10:28:30,902 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:31,133 | INFO | file was copied
+2026-06-03 10:28:31,133 | INFO | Validating data
+2026-06-03 10:28:31,133 | INFO | Data was validated correctly
+2026-06-03 10:28:31,133 | INFO | Solider 17 was created
+2026-06-03 10:28:31,134 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:31,356 | INFO | file was copied
+2026-06-03 10:28:31,356 | INFO | Validating data
+2026-06-03 10:28:31,356 | INFO | Data was validated correctly
+2026-06-03 10:28:31,356 | INFO | Solider 18 was created
+2026-06-03 10:28:31,357 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:31,601 | INFO | file was copied
+2026-06-03 10:28:31,601 | INFO | Validating data
+2026-06-03 10:28:31,601 | INFO | Data was validated correctly
+2026-06-03 10:28:31,601 | INFO | Solider 19 was created
+2026-06-03 10:28:31,602 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:31,849 | INFO | file was copied
+2026-06-03 10:28:31,849 | INFO | Validating data
+2026-06-03 10:28:31,850 | INFO | Data was validated correctly
+2026-06-03 10:28:31,850 | INFO | Solider 20 was created
+2026-06-03 10:28:31,850 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:32,135 | INFO | file was copied
+2026-06-03 10:28:32,135 | INFO | Validating data
+2026-06-03 10:28:32,135 | INFO | Data was validated correctly
+2026-06-03 10:28:32,135 | INFO | Solider 21 was created
+2026-06-03 10:28:32,137 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:32,359 | INFO | file was copied
+2026-06-03 10:28:32,359 | INFO | Validating data
+2026-06-03 10:28:32,359 | INFO | Data was validated correctly
+2026-06-03 10:28:32,359 | INFO | Solider 22 was created
+2026-06-03 10:28:32,359 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:32,602 | INFO | file was copied
+2026-06-03 10:28:32,602 | INFO | Validating data
+2026-06-03 10:28:32,602 | INFO | Data was validated correctly
+2026-06-03 10:28:32,603 | INFO | Solider 23 was created
+2026-06-03 10:28:32,603 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:28:54,831 | INFO | file was copied
+2026-06-03 10:28:54,831 | INFO | Data is ready to use
+2026-06-03 10:29:16,455 | INFO | file was copied
+2026-06-03 10:29:16,455 | INFO | Solder 5 was shown
+2026-06-03 10:29:45,542 | INFO | file was copied
+2026-06-03 10:29:45,542 | INFO | Validating data
+2026-06-03 10:29:45,542 | INFO | Data was validated correctly
+2026-06-03 10:29:45,542 | INFO | Soldier 6 is update correctly
+2026-06-03 10:29:45,543 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:29:46,885 | INFO | file was copied
+2026-06-03 10:29:46,885 | INFO | Validating data
+2026-06-03 10:29:46,885 | INFO | Data was validated correctly
+2026-06-03 10:29:46,885 | INFO | Soldier 6 is update correctly
+2026-06-03 10:29:46,886 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:29:47,455 | INFO | file was copied
+2026-06-03 10:29:47,456 | INFO | Validating data
+2026-06-03 10:29:47,456 | INFO | Data was validated correctly
+2026-06-03 10:29:47,456 | INFO | Soldier 6 is update correctly
+2026-06-03 10:29:47,456 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:30:12,854 | INFO | file was copied
+2026-06-03 10:30:12,854 | INFO | Soldier 12 was deleted successfully
+2026-06-03 10:30:12,855 | INFO | data was written successfully to soldiers.json.
+2026-06-03 10:30:21,350 | INFO | file was copied
+2026-06-03 10:30:21,350 | WARNING | Soldier 12 not found
+2026-06-03 11:27:08,434 | INFO | 1 change detected
+2026-06-03 11:27:08,793 | INFO | 1 change detected

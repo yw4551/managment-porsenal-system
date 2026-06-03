@@ -1,0 +1,7 @@
+client request(show all soldiers) > /soldiers > pull all soldiers from soldiers.json > 200 - success 404 - no soldier
+
+GET | get_all_soldiers() | /soldiers | - | dict of all soldiers | 200 - 404
+GET | get_soldier(id) | /soldiers/{id} | id | dict of soldier | 200 - 404
+POST | add_soldier(dict) | /soldiers | dict of soldier | 201
+PUT | edit_soldier(id) | /soldiers/{id} | id, new_data | "Soldier was updated" | 200 - 404
+DELETE | delete_soldier(id) | /soldiers/{id} | id | "Soldier was deleted" | 200 - 404

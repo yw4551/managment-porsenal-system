@@ -1,0 +1,26 @@
+{
+    "1": {
+        "full_name": "Jane Kate",
+        "rank": "soldier",
+        "unit": 555,
+        "status": "not active"
+    },
+    "2": {
+        "full_name": "Jim Doe",
+        "rank": "commander",
+        "unit": 8200,
+        "status": "active"
+    },
+    "3": {
+        "full_name": "Dan Zim",
+        "rank": "soldier",
+        "unit": 779,
+        "status": "active"
+    },
+    "4": {
+        "full_name": "Yitzi Weiner",
+        "rank": "soldier",
+        "unit": 8200,
+        "status": "active"
+    }
+}
